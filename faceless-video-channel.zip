@@ -1,0 +1,28 @@
+faceless-video-channel/        <-- Root folder
+│
+├── README.md                  <-- Project overview, instructions
+├── LICENSE                    <-- MIT or your choice
+├── .gitignore                 <-- Ignore files like node_modules, temp videos
+│
+├── src/                       <-- All scripts and code
+│   ├── main.py                <-- Main automation script
+│   ├── video_generator.py     <-- Script to create videos
+│   ├── audio_manager.py       <-- Handles voiceovers or audio
+│   ├── scheduler.py           <-- Script to schedule daily uploads
+│   └── utils.py               <-- Helper functions
+│
+├── assets/                    <-- Media assets
+│   ├── images/                <-- Background images, logos, overlays
+│   ├── audio/                 <-- Music, sound effects
+│   └── templates/             <-- Video templates, text overlays
+│
+├── config/                    <-- Configuration files
+│   ├── settings.yaml          <-- API keys, video settings, paths
+│   └── schedule.json          <-- Upload schedule or content plan
+│
+├── output/                    <-- Generated videos (can be in .gitignore)
+│   └── videos/                <-- Daily output videos
+│
+└── docs/                      <-- Documentation
+    ├── installation.md        <-- Setup instructions
+    └── usage.md               <-- How to run scripts
